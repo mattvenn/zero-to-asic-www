@@ -233,11 +233,12 @@ svg.strip{max-width:100%; height:auto; display:block}
 .nl .msg .go{display:block; margin:.45rem 0 .3rem}
 footer{padding:0 1.25rem .6rem; color:var(--faint); font-size:.78rem; display:flex; justify-content:flex-end; flex-wrap:wrap; gap:.5rem}
 .loading{padding:3rem; color:var(--muted)}
+.mwc{display:inline-block; background:#4B5563; color:#fff !important; text-decoration:none; font-weight:600; border-radius:999px; padding:.05rem .6rem}   /* the Made with Gen AI pill */
 </style>
 </head>
 <body>
 <header>
-  <div class="brand"><a href="https://www.zerotoasiccourse.com" title="Zero to ASIC course" aria-label="Zero to ASIC course"><svg viewBox="0 0 3401.5 3401.6" aria-hidden="true"><g fill="currentColor" transform="matrix(1.3333333,0,0,-1.3333333,1322.7806,2078.743)"><g transform="matrix(5,0,0,5,-1133.86,-1133.8572)"><path transform="translate(338.1049,200.4037)" d="m 0,0 66.389,-22.676 -214.282,-56.036 15.083,29.348 h -110.97 l 131.522,261.79 H -274.566 C -296.924,174.5 -309.75,130.285 -309.75,83.061 c 0,-111.623 71.706,-206.523 171.573,-241.105 l 36.387,72.291 73.68,29.884 -57.325,-114.332 c 10.101,-1.237 20.385,-1.857 30.803,-1.857 61.288,0 117.509,21.622 161.506,57.626 L 57.358,113.964 Z"/><path transform="translate(283.4731,538.5829)" d="M 0,0 C -66.422,0 -126.907,-25.385 -172.292,-66.974 H 35.485 l -131.84,-261.941 h 47.291 l 11.221,22.308 42.174,-14.398 127.86,254.031 73.127,-339.567 c 31.288,42.342 49.784,94.716 49.784,151.423 C 255.102,-114.231 140.887,0 0,0"/></g></g></svg></a><span><a href="https://www.zerotoasiccourse.com" title="Zero to ASIC course"><small>Zero to ASIC</small></a><a id="home" href="#step=0" title="Back to the first page"><b>433 MHz OOK radio</b></a></span></div>
+  <div class="brand"><a href="https://www.zerotoasiccourse.com" title="Zero to ASIC course" aria-label="Zero to ASIC course"><svg viewBox="0 0 3401.5 3401.6" aria-hidden="true"><g fill="currentColor" transform="matrix(1.3333333,0,0,-1.3333333,1322.7806,2078.743)"><g transform="matrix(5,0,0,5,-1133.86,-1133.8572)"><path transform="translate(338.1049,200.4037)" d="m 0,0 66.389,-22.676 -214.282,-56.036 15.083,29.348 h -110.97 l 131.522,261.79 H -274.566 C -296.924,174.5 -309.75,130.285 -309.75,83.061 c 0,-111.623 71.706,-206.523 171.573,-241.105 l 36.387,72.291 73.68,29.884 -57.325,-114.332 c 10.101,-1.237 20.385,-1.857 30.803,-1.857 61.288,0 117.509,21.622 161.506,57.626 L 57.358,113.964 Z"/><path transform="translate(283.4731,538.5829)" d="M 0,0 C -66.422,0 -126.907,-25.385 -172.292,-66.974 H 35.485 l -131.84,-261.941 h 47.291 l 11.221,22.308 42.174,-14.398 127.86,254.031 73.127,-339.567 c 31.288,42.342 49.784,94.716 49.784,151.423 C 255.102,-114.231 140.887,0 0,0"/></g></g></svg></a><span><a href="https://www.zerotoasiccourse.com" title="Zero to ASIC course"><small>Zero to ASIC Course</small></a><a id="home" href="#step=0" title="Back to the first page"><b>433 MHz OOK radio</b></a></span></div>
   <nav class="crumbs" aria-label="Level" id="crumbs"></nav>
   <div class="ctl" id="ctl">
   <div class="dist">
@@ -256,7 +257,7 @@ footer{padding:0 1.25rem .6rem; color:var(--faint); font-size:.78rem; display:fl
 <main id="main"><div class="loading">Loading simulation data…</div></main>
 <div class="capbar" id="capbar" hidden></div>
 <footer>
-  <span><a href="https://www.zerotoasiccourse.com/?utm_source=radio_explainer">Zero to ASIC course</a> · <a href="https://www.zerotoasiccourse.com/newsletter/?utm_source=radio_explainer" id="nlfoot">Newsletter</a> · <a href="https://github.com/mattvenn/ook-asic-radio">github.com/mattvenn/ook-asic-radio</a></span>
+  <span><a href="https://www.zerotoasiccourse.com/?utm_source=radio_explainer">Zero to ASIC Course</a> · <a href="https://www.zerotoasiccourse.com/newsletter/?utm_source=radio_explainer" id="nlfoot">Newsletter</a> · <a href="https://github.com/mattvenn/ook-asic-radio">github.com/mattvenn/ook-asic-radio</a> · <a class="mwc" href="https://github.com/mattvenn/ook-asic-radio#how-it-was-made" target="_blank" rel="noopener">Made with Gen AI</a></span>
 </footer>
 <div class="nl" id="nl" hidden role="dialog" aria-modal="true" aria-labelledby="nlh">
   <form id="nlform" novalidate>
@@ -372,7 +373,7 @@ const DOC = REPO + 'docs/how_it_works.md#';
 const SCH = n => 'https://xschem-viewer.com/?file=' + REPO + 'xschem/' + n + '.sch';
 // 3D view of the block's layout, as linked from layout/README.md (the GDS has the same name as the schematic)
 const GDS = (n, dir = 'layout') => 'https://gds-viewer.tinytapeout.com/?url=https://raw.githubusercontent.com/mattvenn/ook-asic-radio/main/' + dir + '/' + n + '.gds';
-const SENS = -92, SENS_T = '−' + -SENS + ' dBm';   // ≥ 99 % of chips at every corner, 10–50 °C (docs/verify_2026-10-13.md); −94 dBm is a best case
+const SENS = -92, SENS_T = '−' + -SENS + ' dBm';   // ≥ 99 % of chips at every corner, 10–50 °C (docs/archive/verify_2026-10-13.md); −94 dBm is a best case
 let D = null;                       // decoded payload
 const S = {level: 'link', focus: null, block: null, p: -56,   // -56 dBm: ~10 m on the path model (new TX), where the page opens
            step: 0, playing: true};
@@ -406,7 +407,7 @@ const HGT = 1, LAMBDA = 299.792458 / 433.92, DB = 4 * HGT * HGT / LAMBDA;
 /* The bench sweep used the old ttsky25b ring on a 1.8 V pad (-8.5 dBm into 50 ohm, ~200 mV swing). The new TX has 3.3 V
    drivers on both arms; after the pads ~1.2 V p-p across the dipole (tb_tx, tt): +3.1 (extracted tile, rc) to +4.3 dBm
    (schematic, all corners) into a 73 ohm dipole model
-   (docs/verify_2026-10-11.md), so ~+3.5 dBm: 12 dB more. Every received power and distance here is the bench path loss
+   (docs/archive/verify_2026-10-11.md), so ~+3.5 dBm: 12 dB more. Every received power and distance here is the bench path loss
    shifted up by that: an estimate until silicon. */
 const BENCH_TX_DBM = -8.5, TX_DBM = 3.5, TX_DB = TX_DBM - BENCH_TX_DBM;
 const WAVE_S = 22, WAVE_N = 32;   // link scene: wavefront spacing on screen (scene units) and how many can be in flight
