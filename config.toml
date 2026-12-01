@@ -27,7 +27,7 @@ newsletter_link = "https://www.zerotoasiccourse.com/newsletter/"
 # Black Friday banner at the top of the digital and analog pages.
 # mode: "off", "upcoming" (tease the sale, push newsletter) or "sale" (show the code)
 [params.blackFriday]
-mode = "sale"
+mode = "off"
 saving = "$150"
 dates = "27th to 29th November"
 ends = "Monday 30th November"
