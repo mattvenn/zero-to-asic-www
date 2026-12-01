@@ -43,6 +43,11 @@ tags: ["course"]
 * [Kunal’s udemy courses](https://www.udemy.com/course/vlsi-academy-custom-layout/)
 * [Nand 2 Tetris](https://www.nand2tetris.org/)
 
+# Interactive explainers
+
+* [OOK radio explainer](/radio/): a 433 MHz on-off keyed radio on six Tiny Tapeout tiles (sky130). Click through every block of the transmitter and receiver and watch the simulated signals
+* [FSK radio explainer](/fsk-radio/): a 433 MHz FSK transceiver on a 2×2 Tiny Tapeout analog tile (GF180MCU), from the oscillator to the zero-IF receiver, with simulated waveforms
+
 # Cheat sheets
 
 * [Analog / RF formula sheet](/analog-rf-formula-sheet.pdf): MOSFETs, small-signal blocks, decibels, noise, PLLs and matching on two printable A4 pages (PDF)
