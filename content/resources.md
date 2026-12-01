@@ -43,6 +43,10 @@ tags: ["course"]
 * [Kunal’s udemy courses](https://www.udemy.com/course/vlsi-academy-custom-layout/)
 * [Nand 2 Tetris](https://www.nand2tetris.org/)
 
+# Cheat sheets
+
+* [Analog / RF formula sheet](/analog-rf-formula-sheet.pdf): MOSFETs, small-signal blocks, decibels, noise, PLLs and matching on two printable A4 pages (PDF)
+
 # Books
 
 * CMOS VLSI Design by Weste & Harris: Expensive but excellent.
