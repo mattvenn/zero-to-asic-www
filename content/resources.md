@@ -50,7 +50,7 @@ tags: ["course"]
 
 # Cheat sheets
 
-* [Analog / RF formula sheet](/analog-rf-formula-sheet.pdf): MOSFETs, small-signal blocks, decibels, noise, PLLs and matching, each with when it holds, on three printable A4 pages (PDF)
+* [Analog / RF formula sheet](/analog-rf-formula-sheet.pdf): MOSFETs, small-signal blocks, decibels, noise, PLLs and matching, each with when it holds, on two printable A4 pages (PDF)
 
 # Books
 
