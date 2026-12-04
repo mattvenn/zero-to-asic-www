@@ -1,7 +1,7 @@
 {{ $type := .type }}
 
-{{ $quotes := site.Data.quotes }}
-{{ $analog_quotes := site.Data.analog_quotes }}
+{{ $quotes := hugo.Data.quotes }}
+{{ $analog_quotes := hugo.Data.analog_quotes }}
 
 {{ $all_quotes := slice }}
 {{ range index $quotes "quotes" }}

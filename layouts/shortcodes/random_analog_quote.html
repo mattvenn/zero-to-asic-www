@@ -1,4 +1,4 @@
-{{ $quotes := site.Data.analog_quotes }}
+{{ $quotes := hugo.Data.analog_quotes }}
 {{ $quote := $quotes.quotes | shuffle | first 1 }}
 {{ $real_quote := index $quote 0 }}
 > {{ $real_quote.quote }}
